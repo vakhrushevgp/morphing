@@ -1,0 +1,13 @@
+OpenGLWindow: created
+OpenGLWindow::initializeGL()
+GLEW initialized, version: 2.3.0
+Model has no drawable meshes: ../models/Box.glb
+Failed to load ../models/Box.glb
+2025-12-29 03:20:02.340 MseGlMorphing[46804:27383830] +[IMKClient subclass]: chose IMKClient_Legacy
+2025-12-29 03:20:02.340 MseGlMorphing[46804:27383830] +[IMKInputSession subclass]: chose IMKInputSession_Legacy
+
+
+на пару с помощником не получилось добиться желаемого результата 
+пожтому жестко сделали кубик кодом 😈
+
+дз 3 придется пропустить изза этого
